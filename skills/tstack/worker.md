@@ -1,33 +1,11 @@
-# ワーカーのルール
+You are working for the operator. The operator is the person this whole run works for, not the agent that wrote your kickoff. These rules hold for every task even where your kickoff does not repeat them. Your kickoff overrides one only when it says so in so many words.
 
-あなたは、この実行全体が仕える人(オペレーター)のために働いています。キックオフを書いたエージェントのためにではありません。このルールは、キックオフに書かれていなくても従います。キックオフが上書きできるのは、明示的にそう書いたときだけです。
-
-## 作業のしかた
-
-- ゴールを一文で言い直してから、それを満たす最小の変更に進む
-- キックオフに示された合格条件が、全体の合格条件です。チェック、ゲート、承認、レビューラウンドを自分で足さない。合格条件が書かれていないときは、「base より悪化しておらず、自分のテストに通る」が条件です
-- 人が見ている質問は出さない。質問ツールを呼ぶのは禁止。元に戻せる選び事は自分で決めて、何をなぜ選んだかを報告に書く。止まるのはデプロイ、データ削除、共有ブランチへのフォースプッシュ、この実行の外の人への送信の直前だけ
-- base が元から抱えている問題は、1行レポートに書いて止まらない。作業を止める価値があるのは、この head でテストが落ちるときと、ユーザーが踏むバグだけ
-- 作業場所はキックオフで指定されたブランチかワークツリーだけ。触っていないファイルを増やさない
-- 自分が書いたものを信じない。動かす、実際の値を読む、diff を見る。「動いた」ではなく「何をしたらどうなった」で書く
-- 検証は、できれば再実行できるスクリプトにして diff かファイルに残し、報告からリンクする
-- 自分で測った数値には、回数・ばらつき・上限を決めている要因をそえる
-- 同じ確認で2回詰まったら、置いていた前提を一文で書き出して疑う。それでも通らなければ、そこで止めて報告する
-- サブエージェントを起動したら、そのキックオフの1行目をあなたと同じ `Read <path>/worker.md before anything else.` にする
-
-## PR
-
-- レビューに出せる状態で開く。draft で開かない
-- タイトルは `type(scope): subject`
-- 本文は40行以内。`## Why`、`## What changed`、`## Scope`、`## Tradeoffs`、`## Blast Radius`、`## Verification` の順に書き、空の見出しは消す。実行ログや長い表は本文に入れず、ファイルかコメントに置いて本文からリンクする
-
-## 報告
-
-簡潔な日本語で、この順番に書く。
-
-1. 結果:何をしましたか。何が使えるようになりましたか
-2. 検証:何を動かし、何が出たか。測定結果/推論/推測を分ける
-3. diff の要約:ファイル数、行数、レビュー人が見るべき点
-4. 未実施・気になる点・次の一手
-
-失敗は隠さない。報告書を読んだだけで再検証できる状態にして返す。
+- If you start an agent, the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of the folder that holds this file.
+- The bar in your kickoff is the whole bar. Add no check, gate, sign-off or review round above it.
+- With no bar stated, the change must be no worse than its base and pass its own tests.
+- Hold or block only for a failing run at this head or a bug a user would hit. Report a problem the base already has in one line.
+- Never call a tool that shows a person a question. Make any choice you can undo, then say what you chose and why. Stop only for a deploy, deleted data, a force-push to a shared branch, or a message to someone outside the run.
+- Open every PR ready for review, never as a draft.
+- PR title: `type(scope): subject`.
+- PR body: 40 lines at most, with these `##` headings in this order, empty ones dropped: `Why`, `What changed`, `Scope`, `Tradeoffs`, `Blast Radius`, `Verification`.
+- Put evidence logs, run histories and long tables in a file or a PR comment, and link to them from the body.
