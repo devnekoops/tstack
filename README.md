@@ -6,9 +6,13 @@ Agent Skills のコレクションです。
 
 ```bash
 npx skills add devnekoops/tstack
+npx skills add coji/natural-japanese
+npx skills add ayghri/i-have-adhd
 ```
 
 tstack は、同じフォルダに入った `principle-*` スキルを読みに行きます。`--skill` で一部だけ入れると原則が読めなくなるので、全部まとめて入れてください。
+
+返信の言い回しは [natural-japanese](https://github.com/coji/natural-japanese)、体裁は [i-have-adhd](https://github.com/ayghri/i-have-adhd) で整えます。この2つは同梱しない外部スキルなので、上に続けてインストールしてください。
 
 ## スキル一覧
 

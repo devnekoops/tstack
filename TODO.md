@@ -8,6 +8,8 @@ skills/tstack/SKILL.md が参照しているのに、まだリポジトリにな
 - [ ] `skills/tstack/playbooks/prototype.md`:答えが出る選択肢で迷ったときの試作の手順
 - [ ] `skills/tstack/playbooks/` の Babysit:PR の状態を見る手順
 - [ ] `skills/tstack/playbooks/` の Shipping:CI が通った PR のスタックを取り込む手順
+- [ ] `skills/tstack/playbooks/` の残りファイル:本文の一覧(調査、bug-fix、performance、hillclimb、実行時フォレンジック、トレースフォレンジック、feature、リファクタリング、ビジュアル整合、skill-creation、eval、release、自律実行、autopilot、autopilot-stack、セッション再開、安全な一時停止、多段階計画、worktree-cleanup、create-pr)に対応するファイルを書く
+- [ ] figure-it-out:どのプレイブックにも当てはまらないタスクの手順
 
 ## 同梱するスキル
 
