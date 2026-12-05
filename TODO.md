@@ -4,7 +4,6 @@ skills/tstack/SKILL.md が参照しているのに、まだリポジトリにな
 
 ## ファイル
 
-- [ ] `skills/tstack/worker.md`:サブエージェントに渡すルール(SKILL.md の「必ず守ること」で1行目に読ませる)
 - [ ] `skills/tstack/playbooks/prototype.md`:答えが出る選択肢で迷ったときの試作の手順
 - [ ] `skills/tstack/playbooks/` の Babysit:PR の状態を見る手順
 - [ ] `skills/tstack/playbooks/` の Shipping:CI が通った PR のスタックを取り込む手順
