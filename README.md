@@ -14,7 +14,9 @@ tstack は、同じフォルダに入った `principle-*` スキルを読みに�
 
 返信の言い回しは [natural-japanese](https://github.com/coji/natural-japanese)、体裁は [i-have-adhd](https://github.com/ayghri/i-have-adhd) で整えます。この2つは同梱しない外部スキルなので、上に続けてインストールしてください。
 
-`skills/tstack/worker.md` は upstream の [pstack](https://github.com/backnotprop/pstack)(MIT)の `skills/poteto-mode/worker.md` を原文のまま置いてある。和訳ではない。更新は upstream のファイルを丸ごと差し替える。
+## 由来
+
+tstack は [pstack](https://github.com/backnotprop/pstack)(MIT、Copyright (c) 2026 Lauren Tan)の日本語二次的著作物です。`principle-*` の多くは upstream の原則の翻訳・圧縮で、`skills/tstack/worker.md` だけは翻訳せず upstream `skills/poteto-mode/worker.md` を原文のまま置いてある。更新は upstream のファイルを丸ごと差し替える。詳細は LICENSE へ。
 
 ## スキル一覧
 
